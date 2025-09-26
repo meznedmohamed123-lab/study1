@@ -1,0 +1,130 @@
+:root{
+    --bg-color:#DAE3E5;
+    --frst:#00171F;
+    --scd:#003459;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: "Roboto Condensed", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Boxes */
+.box {
+    background-color: white;
+    margin: 20px auto;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 5px 5px 10px black;
+    width: 100%;
+    max-width: 600px;
+
+    display: flex;            
+    align-items: center;
+    gap: 20px;
+}
+
+.icon {
+    font-size: 4rem;
+    color: var(--frst);
+    border-right: 2px solid var(--frst);
+    padding-right: 20px;
+}
+
+.right {
+    flex: 1;
+}
+
+.right h4 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.main-btn {
+    background-color: var(--scd);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+/* Calculator */
+#calculator {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(42, 42, 42);
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 30px auto;
+    width: 100%;         
+    max-width: 400px;   
+}
+
+#input {
+    width: 100%;
+    padding: 15px;
+    font-size: 2rem; 
+    border: none;
+    background-color: rgb(58, 58, 58);
+    color: white;
+}
+
+/* Calculator keys */
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 15px;
+}
+
+button {
+    aspect-ratio: 1;
+    width: 100%;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(61, 61, 61);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgb(77, 77, 77);
+}
+button:active {
+    background-color: rgb(130, 130, 130);
+}
+.clear {
+    background-color: orangered;
+}
+.clear:hover {
+    background-color: rgb(255, 82, 19);
+}
+.clear:active {
+    background-color: rgb(255, 127, 80);
+}
+.equal,
+.equal:active,
+.equal:hover
+.equal:focus{
+    background-color:var(--frst);
+}
+
+/*phone */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    .icon {
+        font-size: 3rem;
+    }
+    .right h4 {
+        font-size: 1.3rem;
+    }
+    #input {font-size: 1.8rem;}
+}

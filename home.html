@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>homePage</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <!-- start divs -->
+  <div class="landing">
+    <div class="container">
+         <div class="box">
+            <i class="fa-solid fa-square-root-variable icon"></i>
+            <div class="right">
+                <h4>maths</h4>
+            <a class="btn rounded-pill main-btn" href="math.html">open</a>
+            </div>
+        </div>
+         <div class="box">
+            <i class="fa-solid fa-gauge icon"></i>
+            <div class="right">
+                <h4>physiques</h4>
+            <a class="btn rounded-pill main-btn" href="physiques.html">open</a>
+            </div>
+        </div>
+         <div class="box">
+            <i class="fa-solid fa-square-binary icon"></i>
+            <div class="right">
+                <h4>programmation</h4>
+            <a class="btn rounded-pill main-btn" href="prog.html">open</a>
+            </div>
+        </div>
+    </div>
+</div>
+  <!-- end divs -->
+   <!-- start calc -->
+     <div id="calculator">
+    <input id="input" readonly>
+    <div id="keys">
+
+      <button onclick="appendToDisplay('7')">7</button>
+      <button onclick="appendToDisplay('8')">8</button>
+      <button onclick="appendToDisplay('9')">9</button>
+      <button onclick="appendToDisplay('+')">+</button>
+
+      <button onclick="appendToDisplay('4')">4</button>
+      <button onclick="appendToDisplay('5')">5</button>
+      <button onclick="appendToDisplay('6')">6</button>
+      <button onclick="appendToDisplay('-')">-</button>
+
+      <button onclick="appendToDisplay('1')">1</button>
+      <button onclick="appendToDisplay('2')">2</button>
+      <button onclick="appendToDisplay('3')">3</button>
+       <button onclick="appendToDisplay('*')">*</button>
+
+      <button onclick="appendToDisplay('0')">0</button>
+      <button onclick="appendToDisplay('.')">.</button>
+      <button class="equal" onclick="calculate('=')">=</button>
+      <button onclick="appendToDisplay('/')">
+    <button onclick="clearDisplay()" class="clear">C</button>
+
+    
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>    
+<script src="calc.js"></script>
+</body>
+</html>
